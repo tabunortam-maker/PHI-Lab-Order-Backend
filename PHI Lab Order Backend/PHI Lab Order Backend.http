@@ -1,0 +1,6 @@
+@PHI_Lab_Order_Backend_HostAddress = http://localhost:5014
+
+GET {{PHI_Lab_Order_Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
